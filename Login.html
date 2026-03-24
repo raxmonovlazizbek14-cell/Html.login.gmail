@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title> Email Login</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      height: 100vh;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+    }
+
+    .box {
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(10px);
+      padding: 30px;
+      border-radius: 20px;
+      width: 300px;
+      text-align: center;
+      box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    }
+
+    .icon {
+      font-size: 70px;
+      margin-bottom: 15px;
+    }
+
+    input {
+      width: 90%;
+      padding: 10px;
+      margin-top: 10px;
+      border-radius: 10px;
+      border: none;
+      outline: none;
+      font-size: 16px;
+    }
+
+    button {
+      width: 95%;
+      padding: 12px;
+      margin-top: 20px;
+      border: none;
+      border-radius: 10px;
+      background: #fff;
+      color: #2575fc;
+      font-size: 18px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #e3e3e3;
+    }
+
+    #output {
+      margin-top: 15px;
+      font-size: 16px;
+      white-space: pre-wrap;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box">
+    <div class="icon">📧</div>
+
+    <h2>Email Login</h2>
+
+    <form onsubmit="showData(event)">
+      <input type="email" id="email" placeholder="Email kiriting"><br>
+      <input type="password" id="parol" placeholder="Parol kiriting"><br>
+      <button type="submit">Kiritish</button>
+    </form>
+
+    <p id="output"></p>
+  </div>
+
+  <script>
+    function showData(e) {
+      e.preventDefault();
+      let email = document.getElementById('email').value;
+      let parol = document.getElementById('parol').value;
+
+      document.getElementById('output').innerText =
+        "Email: " + email + "\nParol: " + parol;
+    }
+  </script>
+
+</body>
+</html>
